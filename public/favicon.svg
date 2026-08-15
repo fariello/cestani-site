@@ -5,8 +5,8 @@
     </clipPath>
   </defs>
   
-  <!-- Medium Slate Grey Background (#b3b3b3 - 20% darker than #e0e0e0) with rounded corners -->
-  <rect width="360" height="360" rx="72" ry="72" fill="#b3b3b3" />
+  <!-- Charcoal Grey Background (#555555 - 66% towards black) with rounded corners -->
+  <rect width="360" height="360" rx="72" ry="72" fill="#555555" />
   
   <!-- Emblem Graphic centered with padding -->
   <g transform="translate(487.25, 30.5) scale(0.92)">
