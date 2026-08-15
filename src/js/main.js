@@ -21,8 +21,8 @@ document.addEventListener('DOMContentLoaded', () => {
         appBaseUrl = 'https://app-dev.cestani.com';
       }
       
-      // Redirect to evaluation or voting token entry
-      window.location.href = `${appBaseUrl}/evaluate/${encodeURIComponent(token)}`;
+      // Redirect to the generic single-use link-code entry (survey, poll, ballot, or evaluation)
+      window.location.href = `${appBaseUrl}/r/${encodeURIComponent(token)}`;
     });
   }
 });
