@@ -1,0 +1,1 @@
+../../../cestani-app/deploy/nginx/setup_cestani_nginx.sh
